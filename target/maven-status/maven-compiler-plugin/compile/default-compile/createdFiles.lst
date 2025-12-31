@@ -1,0 +1,13 @@
+com\ucms\domain\GradeCalculator.class
+com\ucms\strategy\SimpleAverageStrategy.class
+com\ucms\strategy\WeightedAverageStrategy.class
+com\ucms\service\AcademicProgressTracker.class
+com\ucms\strategy\GradeCalculator.class
+com\ucms\domain\Discipline.class
+com\ucms\service\EnrollmentService.class
+com\ucms\ui\Main.class
+com\ucms\domain\Grade.class
+com\ucms\domain\Enrollment.class
+com\ucms\strategy\GradeCalculationStrategy.class
+com\ucms\domain\Student.class
+com\ucms\domain\EnrollmentStatus.class

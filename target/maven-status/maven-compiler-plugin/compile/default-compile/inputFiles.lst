@@ -1,0 +1,13 @@
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\service\EnrollmentService.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\domain\Discipline.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\domain\Grade.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\domain\EnrollmentStatus.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\domain\Enrollment.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\strategy\GradeCalculationStrategy.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\domain\GradeCalculator.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\ui\Main.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\service\AcademicProgressTracker.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\strategy\SimpleAverageStrategy.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\domain\Student.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\strategy\WeightedAverageStrategy.java
+E:\IPS\2 ANO\1 SEMESTRE\ENGENHARIA DE SOFTWARE\TRABALHO FINAL\TF\ucms\src\main\java\com\ucms\strategy\GradeCalculator.java

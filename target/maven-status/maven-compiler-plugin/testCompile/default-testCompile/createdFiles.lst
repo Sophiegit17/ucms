@@ -1,0 +1,8 @@
+com\ucms\domain\StudentTest.class
+com\ucms\strategy\SimpleAverageStrategyTest.class
+com\ucms\service\EnrollmentServiceTest.class
+com\ucms\strategy\WeightedAverageStrategyTest.class
+com\ucms\domain\DisciplineTest.class
+com\ucms\domain\GradeCalculatorTest.class
+com\ucms\domain\GradeTest.class
+com\ucms\domain\EnrollmentTest.class
